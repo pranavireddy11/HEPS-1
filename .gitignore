@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+*.env
+backend/.env
+frontend/.env
+
+# Allow env examples
+!.env.example
+!**/.env.example
+
+# Local test scripts
+test-*.js
+**/test-*.js
